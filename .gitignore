@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables (contains secrets/local settings)
+.env
+frontend/.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+dist/
+build/
+
+# Streamlit local configurations
+.streamlit/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+.env
